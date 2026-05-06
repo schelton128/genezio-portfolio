@@ -1,0 +1,10 @@
+.modal{
+    width: 300px;
+
+}
+.modal-content{
+    width: 300px;
+}
+.list-group-item:hover{
+    background-color: aquamarine ;
+}
